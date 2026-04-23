@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "@nomiclabs/hardhat-etherscan": "^3.0.3",
-    "@openzeppelin/contracts": "^4.5.0",
+    "@openzeppelin/contracts": "^4.9.6",
     "dotenv": "^16.0.0",
     "hardhat": "^2.9.3"
   },
